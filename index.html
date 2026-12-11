@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mening Ilovam</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+      main {
+        max-width: 420px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 28px;
+        text-align: center;
+      }
+      h1 { font-size: 22px; margin-bottom: 10px; }
+      p { color: #475569; font-size: 15px; line-height: 1.5; margin-bottom: 20px; }
+      button {
+        background: #059669;
+        color: #fff;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Salom, Android!</h1>
+      <p>Bu ilova oflayn rejimda ham to'liq ishlaydi.</p>
+      <button onclick="document.querySelector('p').textContent = 'Tugma bosildi: ' + new Date().toLocaleTimeString()">
+        Tekshirib ko'rish
+      </button>
+    </main>
+  </body>
+</html>
